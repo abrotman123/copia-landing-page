@@ -109,6 +109,20 @@
     height: 76px;
   }
   .logo{display:flex; align-items:center; gap:10px}
+  .logo-mark{ position: relative; display: inline-block; line-height: 0 }
+  .logo-mark img{height: 34px; width:auto}
+  .logo-mark .tm{
+    position: absolute;
+    top: 2px;
+    left: 100%;
+    margin-left: 2px;
+    font-family: var(--body);
+    font-weight: 600;
+    font-size: 9px;
+    color: var(--ink);
+    line-height: 1;
+    letter-spacing: 0;
+  }
   .logo img{height: 34px; width:auto}
   .nav-links{display:flex; align-items:center; gap: 36px}
   .nav-links a{
@@ -961,7 +975,10 @@
 <nav class="nav" data-screen-label="Nav">
   <div class="wrap nav-inner">
     <a href="#" class="logo" aria-label="Copia Collective">
-      <img src="brand/copia-logo.png" alt="Copia Collective" />
+      <span class="logo-mark">
+        <img src="brand/copia-logo.png" alt="Copia Collective" />
+        <span class="tm" aria-hidden="true">™</span>
+      </span>
     </a>
     <div class="nav-links">
       <a href="#problem">The Problem</a>
