@@ -190,7 +190,8 @@
     align-items: center;
   }
   .hero h1{
-    font-size: clamp(28px, 4.2vw, 60px);
+    font-size: clamp(22px, 2.8vw, 38px);
+    line-height: 1.2;
     margin: 22px 0 24px;
   }
   .hero h1 .leaf{
@@ -810,8 +811,8 @@
     background: var(--white);
   }
   .final-card{
-    background: var(--ink);
-    color: var(--white);
+    background: var(--sand);
+    color: var(--ink);
     border-radius: 32px;
     padding: clamp(48px, 7vw, 110px) clamp(28px, 5vw, 80px);
     position: relative;
@@ -821,8 +822,8 @@
     content:"";
     position: absolute; inset: 0;
     background:
-      radial-gradient(700px 480px at 90% 110%, rgba(184,176,149,.32), transparent 60%),
-      radial-gradient(500px 360px at 10% -10%, rgba(184,176,149,.18), transparent 60%);
+      radial-gradient(700px 480px at 90% 110%, rgba(255,255,255,.35), transparent 60%),
+      radial-gradient(500px 360px at 10% -10%, rgba(2,52,67,.08), transparent 60%);
     pointer-events:none;
   }
   .final-inner{
@@ -834,33 +835,33 @@
   }
   .final h2{
     font-size: clamp(38px, 5.4vw, 80px);
-    color: var(--white);
+    color: var(--ink);
     margin: 18px 0 22px;
   }
-  .final h2 em{ color: var(--sand); font-style: italic }
+  .final h2 em{ color: var(--ink-90); font-style: italic; font-weight: 400 }
   .final p{
-    color: rgba(255,255,255,.72);
+    color: var(--ink-60);
     font-size: clamp(15px, 1.05vw, 17px);
     max-width: 50ch;
     margin: 0 0 32px;
   }
-  .final .eyebrow{ color: var(--sand) }
+  .final .eyebrow{ color: var(--ink) }
   .final .signup{
-    background: rgba(255,255,255,.06);
-    border-color: rgba(255,255,255,.18);
-    box-shadow: none;
+    background: rgba(255,255,255,.55);
+    border-color: rgba(2,52,67,.18);
+    box-shadow: 0 10px 30px -22px rgba(2,52,67,.35);
   }
-  .final .signup input{ color: var(--white) }
-  .final .signup input::placeholder{ color: rgba(255,255,255,.5) }
+  .final .signup input{ color: var(--ink) }
+  .final .signup input::placeholder{ color: var(--ink-40) }
   .final .signup .btn-primary{
-    background: var(--sand); color: var(--ink);
+    background: var(--ink); color: var(--white);
   }
-  .final .signup .btn-primary:hover{ background: #c2bb9f }
-  .final .signup .btn-primary .arrow{ color: var(--ink) }
+  .final .signup .btn-primary:hover{ background: #012a37 }
+  .final .signup .btn-primary .arrow{ color: var(--white) }
   .final .signup .btn-primary .arrow::after{
     background:
-      linear-gradient(45deg, transparent 44%, var(--ink) 44%, var(--ink) 56%, transparent 56%) center/8px 8px no-repeat,
-      linear-gradient(135deg, transparent 44%, var(--ink) 44%, var(--ink) 56%, transparent 56%) center/8px 1.5px no-repeat;
+      linear-gradient(45deg, transparent 44%, var(--white) 44%, var(--white) 56%, transparent 56%) center/8px 8px no-repeat,
+      linear-gradient(135deg, transparent 44%, var(--white) 44%, var(--white) 56%, transparent 56%) center/8px 1.5px no-repeat;
   }
 
   .perks{
@@ -869,24 +870,24 @@
   .perk{
     display:flex; gap: 16px; align-items:flex-start;
     padding: 18px 20px;
-    background: rgba(255,255,255,.05);
-    border: 1px solid rgba(255,255,255,.12);
+    background: rgba(255,255,255,.4);
+    border: 1px solid rgba(2,52,67,.12);
     border-radius: 16px;
   }
   .perk .icon{
     width: 38px; height: 38px; border-radius: 10px;
-    background: var(--sand); color: var(--ink);
+    background: var(--ink); color: var(--white);
     display:grid; place-items:center;
     flex: 0 0 auto;
   }
   .perk b{
     font-family: var(--display); font-weight: 500;
     font-size: 15px;
-    color: var(--white);
+    color: var(--ink);
     display:block; margin-bottom: 2px;
   }
   .perk span{
-    font-size: 13px; color: rgba(255,255,255,.65);
+    font-size: 13px; color: var(--ink-60);
     line-height: 1.5;
   }
 
@@ -978,13 +979,12 @@
 <section class="hero" data-screen-label="01 Hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="eyebrow reveal">A Conscious Commerce Movement</span>
+      <span class="eyebrow reveal">Buy less. Choose well. Know the story behind it.</span>
       <h1 class="display reveal d1">
-        The trusted community<br />
-        for <span class="accent">eco-ethical</span> commerce.
+        Copia<sup style="font-size:.35em;font-weight:400;vertical-align:super;letter-spacing:0;margin-left:.05em">™</sup> Collective is a <em class="accent">curated marketplace</em> bringing together brands that are trying to do things better, thoughtfully made products, transparent practices and real people behind them.
       </h1>
       <p class="lede reveal d2">
-        Join the community connecting verified eco-ethical brands with conscious consumers, where every purchase carries a story, and every story shapes a better future.
+        We believe shopping can feel more human, more connected and more considered.
       </p>
 
       <form class="signup reveal d3" onsubmit="event.preventDefault(); this.querySelector('button').innerHTML='<span>You&rsquo;re in ✓</span>';">
@@ -997,18 +997,12 @@
 
     <div class="hero-stage reveal d2" aria-hidden="true">
       <div class="main">
-        <image-slot id="hero-main" style="width:100%;height:100%" shape="rounded" radius="24" src="https://images.unsplash.com/photo-1581338834647-b0fb40704e21?auto=format&fit=crop&w=900&q=80" placeholder="Drop hero photo, maker portrait, natural light"></image-slot>
+        <image-slot id="hero-main" style="width:100%;height:100%" shape="rounded" radius="24" src="brand/hero.jpg" placeholder="Drop hero photo, maker portrait, natural light"></image-slot>
       </div>
       <div class="accent-img">
         <image-slot id="hero-accent" style="width:100%;height:100%" shape="rounded" radius="14" src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=500&q=80" placeholder="Drop detail, hand-loomed textile"></image-slot>
       </div>
-      <div class="badge">
-        <div class="ring"><span style="font-size:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M5 20c0-9 7-15 15-15-.5 9-6 15-15 15z"/><path d="M5 20c4-4 8-7 13-12"/></svg></span></div>
-        <div class="copy">
-          <b>Hand-picked, with intention</b>
-          <small>every maker, vetted by humans</small>
-        </div>
-      </div>
+      <div class="badge" hidden style="display:none"></div>
       <div class="pill" hidden style="display:none"></div>
     </div>
   </div>
@@ -1080,7 +1074,7 @@
   <div class="wrap">
     <div class="framework-head">
       <div>
-        <span class="eyebrow reveal">The Copia Solution</span>
+        <span class="eyebrow reveal">The Copia Collective Solution</span>
         <h2 class="display reveal d1">Every brand earns its place. <em>Across five pillars.</em></h2>
       </div>
       <div>
@@ -1144,7 +1138,7 @@
 
     <div class="framework-foot">
       <div class="copy">
-        <em>Verified by humans, not algorithms.</em> A panel of independent experts reviews every applicant, with annual re-assessment to keep standards rising.
+        A panel of independent experts reviews every applicant, with annual re-assessment to keep standards rising.
       </div>
       <a href="#" class="btn btn-ghost" hidden style="display:none"></a>
     </div>
@@ -1156,16 +1150,16 @@
   <div class="wrap">
     <div class="ethos-head">
       <span class="eyebrow reveal">The Ethos Loop</span>
-      <h2 class="display reveal d1">One ecosystem.<br/>Four <em>interconnected</em> rhythms.</h2>
+      <h2 class="display reveal d1">Verified by <em>humans</em>,<br/>not algorithms.</h2>
       <p class="lede reveal d2">
-        Copia is more than a marketplace. It's a living loop of commerce, content, community, and circularity, where every interaction extends the life of an idea, a garment, or a relationship.
+        Copia Collective is more than a marketplace. It's a living loop of commerce, content, community, and circularity, where every interaction extends the life of an idea, a garment, or a relationship.
       </p>
     </div>
 
     <div class="loop reveal d2">
       <div class="loop-center">
         <span>The Loop</span>
-        <strong>Copia<br/>Ethos</strong>
+        <strong>Copia Collective<br/>Ethos</strong>
       </div>
 
       <article class="quad q1">
@@ -1237,11 +1231,11 @@
     <div>
       <span class="eyebrow reveal">A Different Kind of Shopping</span>
       <h2 class="display reveal d1">We care about what we wear. Sharing is caring.</h2>
-      <p class="lede reveal d2">Optimism over guilt. Craft over convenience. Connection over consumption. Copia is a quieter, more confident way to live with the things you love.</p>
+      <p class="lede reveal d2">Optimism over guilt. Craft over convenience. Connection over consumption. Copia Collective is a quieter, more confident way to live with the things you love.</p>
       <p class="quote reveal d3">
         "Buy less. Care more. Choose pieces with stories worth telling, and people worth knowing."
       </p>
-      <div class="attribution reveal d3">· The Copia Manifesto</div>
+      <div class="attribution reveal d3">· The Copia Collective Manifesto</div>
     </div>
     <div class="editorial-stage reveal d2">
       <image-slot id="editorial-portrait" style="width:100%;height:100%" shape="rounded" radius="22" src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80" placeholder="Drop portrait, maker at workshop"></image-slot>
@@ -1305,7 +1299,7 @@
   <div class="wrap">
     <div class="foot-grid" hidden style="display:none"></div>
     <div class="foot-bottom">
-      <span>© 2026 Copia Collective. Made with care.</span>
+      <span>© 2026 Cornucopia Colleagues, Inc. All Rights Reserved.</span>
       <div class="socials" aria-label="Social links">
         <a href="#" aria-label="Instagram">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
